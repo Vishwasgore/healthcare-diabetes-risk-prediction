@@ -1,0 +1,2 @@
+# This file ensures the plots folder is tracked by Git
+# The actual plot images will be generated when you run data_analysis.py
